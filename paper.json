@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 79564,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "2cdf681c122a62bc8bb84209a60a2b06f3c0ed9a66a51dd15e6adb0b26c74111",
+      "sha256": "2cdf681c122a62bc8bb84209a60a2b06f3c0ed9a66a51dd15e6adb0b26c74111"
+    },
+    "source": {
+      "bytes": 7008,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "2516658265e2c2d9fc491194673434fb7774545e492c790db7bc7e0aef77ee63",
+      "sha256": "2516658265e2c2d9fc491194673434fb7774545e492c790db7bc7e0aef77ee63"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We answer Baker's Open Problem (arXiv:1311.7094v2, §4.4, p. 13) by showing that his normalized quartic integral operator on complex L²(R) has a negative eigenvalue precisely for a > 1, using Cauchy-kernel factorization and a complex-strip Gram obstruction. For 0 < a ≤ 1 its quadratic form is strictly positive on nonzero functions. For a > 1 both the even and odd restrictions have a negative eigenvalue.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "41258a4eeedca2b6507da43721c88a83ce24de5e",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/41258a4eeedca2b6507da43721c88a83ce24de5e/D5/S3/HilbertOperators/BakerQuarticThreshold.lean#L920"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 79564,
+      "sha256": "2cdf681c122a62bc8bb84209a60a2b06f3c0ed9a66a51dd15e6adb0b26c74111",
+      "url": "/api/v1/collected-papers/baker-2014-quartic-operator-threshold/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-18T20:31:56.084568583Z",
+    "record": "baker-2014-quartic-operator-threshold",
+    "repository_name": "10.5281-zenodo.25397543-answer-to-baker-s-open-problem-on-the-quartic-integral-operator",
+    "source": {
+      "bytes": 7008,
+      "sha256": "2516658265e2c2d9fc491194673434fb7774545e492c790db7bc7e0aef77ee63",
+      "url": "/api/v1/collected-papers/baker-2014-quartic-operator-threshold/files/source?version=2"
+    },
+    "title": "Answer to Baker's open problem on the quartic integral operator",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-18T20:31:56.084568583Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "baker-2014-quartic-operator-threshold"
+  }
+}
