@@ -5,13 +5,15 @@
 We answer Baker's Open Problem (arXiv:1311.7094v2, §4.4, p. 13) by showing that his normalized quartic integral operator on complex L²(R) has a negative eigenvalue precisely for a > 1, using Cauchy-kernel factorization and a complex-strip Gram obstruction. For 0 < a ≤ 1 its quadratic form is strictly positive on nonzero functions. For a > 1 both the even and odd restrictions have a negative eigenvalue.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25397544](https://doi.org/10.5281/zenodo.25397544)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25397543](https://doi.org/10.5281/zenodo.25397543)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [baker-2014-quartic-operator-threshold](https://mathesis-omega-research.apps.chrono-ai.fun/papers/baker-2014-quartic-operator-threshold?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Answer to Baker's open problem on the quartic integral operator. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/baker-2014-quartic-operator-threshold?version=2
+Haobo Ma, Wenlin Zhang (2026). Answer to Baker's open problem on the quartic integral operator. Mathesis, version 2. https://doi.org/10.5281/zenodo.25397544
 
 ## Statement progress
 
